@@ -1,2 +1,5 @@
 p-1:
 to compare null value we use is but we dont use = and !=
+p-2:
+count(col_name) it considers only not null values 
+count(*) considers null also
