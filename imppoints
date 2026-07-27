@@ -1,0 +1,2 @@
+p-1:
+to compare null value we use is but we dont use = and !=
